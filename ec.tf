@@ -9,7 +9,7 @@ resource "aws_default_vpc" "default" {}
 
 # Security Group
 resource "aws_security_group" "my_security_group" {
-  name        = "terra-auto-sg1"
+  name        = "terra-auto-sg2"
   vpc_id      = aws_default_vpc.default.id # interpolation
   description = "Inbound and outbound rules for the instance security group"
 }
